@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Mohamed Erradi 👋
 
-<!--
-**ERRAMO-HD/ERRAMO-HD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mechatronics Engineering Student | Robotics • Embedded Systems • AI
 
-Here are some ideas to get you started:
+I'm a Mechatronics Engineering student passionate about building intelligent and autonomous systems by combining **mechanical engineering, electronics, embedded systems, robotics, and artificial intelligence**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+
+### Programming
+
+* C / C++
+* Python
+* MATLAB
+
+### Embedded Systems
+
+* Arduino / ATmega328P
+* ESP32
+* FreeRTOS
+* UART • I²C • PWM
+* Sensors & Actuators
+
+### Robotics & Automation
+
+* ROS 2
+* Gazebo
+* Webots
+* Industrial Automation
+* Control Systems
+
+### AI & Computer Vision
+
+* Machine Learning
+* Computer Vision
+* OpenCV
+* YOLO
+
+### Engineering Tools
+
+* MATLAB / Simulink
+* CATIA V5
+* Proteus
+
+## 🚀 Featured Projects
+
+* 🤖 **AI-Powered Autonomous Mobile Robot**
+* 🏭 **AI Predictive Maintenance System**
+* ⚙️ **AI-Powered Smart Conveyor System**
+* ✈️ **Fly-by-Wire ECU**
+* 🔌 **Embedded Systems & Motor Control Projects**
+
+## 📚 Currently Learning
+
+* Autonomous Robotics
+* ROS 2
+* Computer Vision
+* Artificial Intelligence
+* Advanced Embedded Systems
+* IOT
+
+## 🎯 Interests
+
+Robotics • Autonomous Systems • Embedded Systems • AI • Industrial Automation • Control Systems
+
+## 📫 Connect With Me
+
+* [LinkedIn](https://www.linkedin.com/in/mohamed-erradi-630a07335)
