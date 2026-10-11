@@ -40,6 +40,7 @@ I'm a Mechatronics Engineering student passionate about building intelligent and
 * MATLAB / Simulink
 * CATIA V5
 * Proteus
+* SOLIDWORKS
 
 ## 🚀 Featured Projects
 
