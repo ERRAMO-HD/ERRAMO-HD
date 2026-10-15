@@ -61,7 +61,7 @@ I'm a Mechatronics Engineering student passionate about building intelligent and
 
 ## 🎯 Interests
 
-Robotics • Autonomous Systems • Embedded Systems • AI • Industrial Automation • Control Systems
+Robotics • Autonomous Systems • Embedded Systems • AI • Industrial Automation • Control Systems • IOT
 
 ## 📫 Connect With Me
 
