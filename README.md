@@ -12,20 +12,24 @@ I'm a Mechatronics Engineering student passionate about building intelligent and
 * Python
 * MATLAB
 
-### Embedded Systems
+### Embedded Systems, Aeronautics & Automotive
 
 * Arduino / ATmega328P
 * ESP32
 * FreeRTOS
 * UART • I²C • PWM
 * Sensors & Actuators
+* SCADE & Dev++
+* HIL/SIL/PIL & code generation 
+* MBD (Simulink/SCADE)
+* Normes/Standards (ISO 26262,..)
 
 ### Robotics & Automation
 
 * ROS 2
 * Gazebo
 * Webots
-* Industrial Automation
+* Industrial Automation (PLC)
 * Control Systems
 
 ### AI & Computer Vision
@@ -61,7 +65,7 @@ I'm a Mechatronics Engineering student passionate about building intelligent and
 
 ## 🎯 Interests
 
-Robotics • Autonomous Systems • Embedded Systems • AI • Industrial Automation • Control Systems • IOT
+Robotics • Autonomous Systems • Embedded Systems • AI • Industrial Automation • Control Systems • IOT • Aeronautics & Automotive
 
 ## 📫 Connect With Me
 
