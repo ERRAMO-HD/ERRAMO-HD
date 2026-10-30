@@ -19,7 +19,7 @@ I'm a Mechatronics Engineering student passionate about building intelligent and
 * FreeRTOS
 * UART • I²C • PWM
 * Sensors & Actuators
-* SCADE & Dev++
+* SCADE & Dev-C++
 * HIL/SIL/PIL & code generation 
 * MBD (Simulink/SCADE)
 * Normes/Standards (ISO 26262,..)
